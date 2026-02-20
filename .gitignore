@@ -1,0 +1,29 @@
+# ── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Environment ──────────────────────────────
+.env
+*.env
+
+# ── Large source XLS files (not needed at runtime) ──
+data/aws_billing.xls
+data/azure_billing.xls
+
+# ── Misc ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+test_results.txt
+
+# ── Streamlit secrets (NEVER commit real keys) ───────────────
+.streamlit/secrets.toml
+
+# ── Neo4j downloads ──────────────────────────
+*.zip

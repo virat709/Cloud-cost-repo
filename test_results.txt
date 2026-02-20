@@ -1,0 +1,375 @@
+================================================================================
+CLOUD COST KNOWLEDGE BASE — TEST QUERY RESULTS
+Assignment 4, Part E
+================================================================================
+
+
+──────────────────────────────────────────────────────────────────────
+Query 1: What are the total AWS costs broken down by service?
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['aws', 'total']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [AWS] Amazon Relational Database Service (Databases): 17.7815 USD | 26 records
+  [AWS] AWS Glue (Analytics): 3.8714 USD | 17 records
+  [AWS] Amazon Elastic Compute Cloud (Compute): 1.7945 USD | 328 records
+  [AWS] Amazon Inspector (Security): 1.1933 USD | 26 records
+  [AWS] AmazonCloudWatch (Management and Governance): 1.1282 USD | 34 records
+  [AWS] AWS Transfer Family (Migration): 0.2340 USD | 1 records
+  [AWS] Amazon FSx (Storage): 0.2107 USD | 19 records
+  [AWS] AWS Backup (Storage): 0.1536 USD | 57 records
+  [AWS] Amazon Route 53 (Networking): 0.1464 USD | 10 records
+  [AWS] Amazon Virtual Private Cloud [Answer]:
+Here are the total AWS costs broken down by service:
+
+*   **Amazon Relational Database Service (Databases):** $17.78 USD
+*   **AWS Glue (Analytics):** $3.87 USD
+*   **Amazon Elastic Compute Cloud (Compute):** $1.79 USD
+*   **Amazon Inspector (Security):** $1.19 USD
+*   **AmazonCloudWatch (Management and Governance):** $1.13 USD
+*   **AWS Transfer Family (Migration):** $0.23 USD
+*   **Amazon FSx (Storage):** $0.21 USD
+*   **AWS Backup (Storage):** $0.15 USD
+*   **Amazon Route 53 (Networking):** $0.15 USD
+*   **Amazon Virtual Private Cloud (Networking):** $0.11 USD
+*   **Amazon Elastic File System (Storage):** $0.09 USD
+*   **Amazon Athena (Analytics):** $0.08 USD
+*   **Amazon ElastiCache (Databases):** $0.08 USD
+*   **Elastic Load Balancing (Networking):** $0.04 USD
+*   **AWS Config (Management and Governance):** $0.04 USD
+
+**Total AWS Cost:** $27.05 USD
+
+**Cost Optimization Opportunities:**
+
+*   **Amazon Relational Database Service** is the highest cost service, accounting for $17.78 USD. Investigating the usage of these database instances (e.g., instance size, utilization, reserved instance opportunities, or rightsizing) could lead to significant savings.
+
+
+──────────────────────────────────────────────────────────────────────
+Query 2: What are the total Azure costs broken down by service?
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['azure', 'total']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [Azure] Virtual Machines (Compute): 17.2080 AUD | 126 re[Answer]:
+Here are the total Azure costs broken down by service:
+
+**Azure Costs by Service**
+
+*   **Azure Monitor (Management and Governance):** 555.2219 AUD
+*   **Azure SQL Database (Databases):** 191.4249 AUD
+*   **Azure Data Factory (Integration):** 39.4976 AUD
+*   **Event Hubs (Integration):** 38.6985 AUD
+*   **Storage Accounts (Storage):** 26.0162 AUD
+*   **Azure Site Recovery (Management and Governance):** 25.7599 AUD
+*   **Azure DevOps (Developer Tools):** 21.0256 AUD
+*   **Azure Synapse Analytics (Analytics):** 20.3377 AUD
+*   **Virtual Machines (Compute):** 17.2080 AUD
+*   **Azure App Service (Web):** 15.2417 AUD
+*   **Microsoft Purview (Management and Governance):** 15.2370 AUD
+*   **Azure Private Link (Networking):** 9.0718 AUD
+*   **Azure DB for PostgreSQL (Databases):** 7.7018 AUD
+*   **Azure Bastion (Networking):** 5.8427 AUD
+*   **Logic Apps (Integration):** 3.7201 AUD
+
+**Cost Optimization Opportunity:**
+
+*   **Azure Monitor** accounts for the largest portion of Azure spend (555.2219 AUD), which is over half of the total Azure cost. Reviewing monitoring configurations, data retention policies, and alert rules for potential over-provisioning or unnecessary logging could lead to significant cost savings.
+
+
+──────────────────────────────────────────────────────────────────────
+Query 3: Compare storage costs between AWS and Azure
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['compare', 'storage', 'aws', 'azure']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [AWS] Amazon Relational Database Service (Databases): 17[Answer]:
+Based on the provided context, here is a comparison of storage costs between AWS and Azure:
+
+### Storage Cost Breakdown
+
+| Provider | Service                      | Cost      | Currency |
+| :------- | :--------------------------- | :-------- | :------- |
+| **AWS**  | Amazon FSx                   | $0.2107   | USD      |
+|          | AWS Backup                   | $0.1536   | USD      |
+|          | Amazon Elastic File System   | $0.0899   | USD      |
+|          | Amazon Simple Storage Service| $0.0059   | USD      |
+|          | Amazon Glacier               | $0.0000   | USD      |
+| **Azure**| Storage Accounts             | 26.0162   | AUD      |
+
+### Total Storage Costs
+
+*   **AWS Total Storage Cost:** $0.4601 USD
+*   **Azure Total Storage Cost:** 26.0162 AUD
+
+**Note on Currency:** AWS costs are in USD, while Azure costs are in AUD, so a direct numerical comparison without currency conversion is not possible from the provided data.
+
+### Cost Optimization Opportunities
+
+*   **AWS Glacier:** Amazon Glacier shows $0.0000 USD, which indicates it's either not being used or its costs are negligible. This service is typically used for archival data storage, which is very cost-effective for long-term retention with infrequent access. If there are other storage needs that fit this profile, further utilizing Glacier could be an optimization.
+*   **Azure Storage Accounts:** Azure Storage Accounts represent a significant portion of Azure's storage spend at 26.0162 AUD. It is also associated with 532 records, indicating widespread usage. Investigating the specific types of storage used (e.g., hot, cool, archive tiers) and optimizing based on data access patterns could lead to savings.
+
+
+──────────────────────────────────────────────────────────────────────
+Query 4: Which region has the highest total cloud spend?
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['region', 'top', 'total']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [AWS] Amazon Relational Database Service (Databases): 17[Answer]:
+Based on the provided context, the region with the highest total cloud spend is **Australia East** (Azure).
+
+*   **Azure Australia East:** 993.4461 AUD
+
+
+──────────────────────────────────────────────────────────────────────
+Query 5: Show me the monthly cost trend for compute services
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['compute', 'trend']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [AWS] Amazon Relational Database Service (Databases): 17[Answer]:
+Based on the provided context, I can show the overall monthly cost trend for each cloud provider and the total costs for compute services, but the context does not provide a monthly cost trend specifically for compute services.
+
+Here's the available information regarding compute costs and monthly trends:
+
+### Overall Monthly Cost Trend
+The context provides the total cost for each provider for specific months:
+
+*   **AWS:**
+    *   **2025-03:** $27.05 USD (across 1000 records)
+*   **Azure:**
+    *   **2025-01:** 1,000.89 AUD (across 999 records)
+
+### Compute Cost Breakdown (Total, Not Monthly Trend)
+The context provides the total cost for various compute services, but not a monthly trend for these specific services:
+
+| Provider | Service                                    | Cost         |
+| :------- | :----------------------------------------- | :----------- |
+| AWS      | Amazon Elastic Compute Cloud               | $1.79 USD    |
+| AWS      | AWS Lambda                                 | $0.02 USD    |
+| AWS      | Amazon EC2 Container Registry (ECR)        | $0.00 USD    |
+| AWS      | AWS Step Functions                         | $0.00 USD    |
+| AWS      | Amazon Elastic Container Service           | $0.00 USD    |
+| AWS      | Amazon Elastic Container Service for Kubernetes | $0.00 USD    |
+| Azure    | Virtual Machines                           | 17.21 AUD    |
+| Azure    | Azure Container Registry                   | 0.21 AUD     |
+
+**Data Insufficiency:** The provided context does not offer a monthly cost trend *specifically* for compute services. It only shows the overall monthly total for each provider and a total cost breakdown for compute services without a monthly dimension.
+
+
+──────────────────────────────────────────────────────────────────────
+Query 6: Which service has the highest cost per unit of usage?
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['top']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [AWS] Amazon Relational Database Service (Databases): 17[Answer]:
+Based on the "Semantically Similar Records" section, which explicitly states costs per unit of usage, the service with the highest cost per unit of usage is **Amazon Simple Queue Service (SQS)**.
+
+*   **Amazon Simple Queue Service (SQS) Integration**: $0.40 USD per million standard requests.
+*   Amazon Relational Database Service (RDS) Databases: $0.248 USD per GB-month of I/O-Optimized consumed storage.
+*   Amazon Kinesis Firehose Analytics: $0.037 USD per GB of data ingested.
+
+Therefore, **Amazon Simple Queue Service (SQS)** has the highest stated cost per its defined unit of usage at **$0.40 USD per million requests**.
+
+
+──────────────────────────────────────────────────────────────────────
+Query 7: Which accounts or subscriptions have the highest spend?
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['top']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [AWS] Amazon Relational Database Service (Databases): 17[Answer]:
+Here are the accounts and subscriptions with the highest spend:
+
+*   **gsafj-pfb-ratvarrevat-cebq (Azure):** 554.8445 AUD
+*   **gsafj-rqnf-nanylgvpf-abacebq (Azure):** 411.5681 AUD
+*   **gsafj-nalpybhq-zcn57-cebq (AWS):** 27.0467 USD
+*   **gsafj-pf-cevzniren-cebq (Azure):** 8.9808 AUD
+*   **gsafj-nan-vcnanylgvpf-cebq (Azure):** 8.0253 AUD
+
+
+──────────────────────────────────────────────────────────────────────
+Query 8: What are the top 3 cost optimization opportunities?
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['top']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [AWS] Amazon Relational Database Service (Databases): 17[Answer]:
+Based on the provided context, here are the top 3 cost optimization opportunities:
+
+1.  **High Azure Log Analytics Workspace Spend (548.94 AUD):**
+    *   **Details:** The `fragvary-cebqhpgvba` (Log Analytics workspace) is the single highest cost resource, accounting for **548.94 AUD** of the total Azure spend. This resource is driving the majority of the **Azure Monitor (Management and Governance)** service cost of **555.22 AUD**.
+    *   **Opportunity:** Investigate the data ingestion rates and retention policies for this Log Analytics workspace. Often, reducing the amount of data ingested, optimizing queries, or shortening data retention periods can lead to significant cost savings. Confirm if all logs being ingested are necessary for operational or compliance requirements.
+
+2.  **Azure SQL Database Costs (191.42 AUD):**
+    *   **Details:** **Azure SQL Database (Databases)** is the second highest spending service category in Azure, totaling **191.42 AUD** across 40 records. Two specific SQL databases, `ezf-vnhqvgbe-fdy-abacebq/ezf-vnhqvgbe-qo-oyq` and `gsafj-pezf-ebnqfnsrgl-fei-abacebq56/ebnqfnsrglnanylgvpf-qo-qri`, contribute significantly with **55.48 AUD** and **27.22 AUD**, respectively.
+    *   **Opportunity:** Evaluate the performance tiers and scaling of these SQL databases. Opportunities include right-sizing databases to actual workload demands, exploring serverless options for intermittent workloads, leveraging Azure Hybrid Benefit for SQL Server licenses, or purchasing Reserved Instances for consistent workloads to achieve discounts.
+
+3.  **Unidentified AWS Resource Cost (25.77 USD):**
+    *   **Details:** A resource identified as `unnamed (Unknown)` accounts for **25.77 USD** of the total AWS spend of 27.05 USD. This single unidentified resource makes up over 95% of the entire AWS bill.
+    *   **Opportunity:** The lack of identification for this significant portion of AWS spend is a critical FinOps visibility issue. Immediate action should be taken to identify what this resource is, its purpose, and if it is still required. Understanding its nature is the first step towards determining if it can be optimized, right-sized, or decommissioned if no longer needed.
+
+
+──────────────────────────────────────────────────────────────────────
+Query 9: What is the total multi-cloud spend and how is it distributed between AWS and Azure?
+──────────────────────────────────────────────────────────────────────
+
+[Intent]: ['aws', 'azure', 'total']
+[Hits]: 10 semantically similar records
+
+[Context]:
+=== CLOUD COST KNOWLEDGE BASE CONTEXT ===
+
+## Provider Cost Totals
+  AWS: 27.0467 USD across 1000 records
+  Azure: 1000.8931 AUD across 999 records
+
+## Cost by Service (top results)
+  [Azure] Azure Monitor (Management and Governance): 555.2219 AUD | 21 records
+  [Azure] Azure SQL Database (Databases): 191.4249 AUD | 40 records
+  [Azure] Azure Data Factory (Integration): 39.4976 AUD | 31 records
+  [Azure] Event Hubs (Integration): 38.6985 AUD | 5 records
+  [Azure] Storage Accounts (Storage): 26.0162 AUD | 532 records
+  [Azure] Azure Site Recovery (Management and Governance): 25.7599 AUD | 4 records
+  [Azure] Azure DevOps (Developer Tools): 21.0256 AUD | 1 records
+  [Azure] Azure Synapse Analytics (Analytics): 20.3377 AUD | 4 records
+  [AWS] Amazon Relational Database Service (Databases): 17[Answer]:
+Based on the provided context:
+
+The total multi-cloud spend and its distribution are as follows:
+
+*   **AWS Total Spend:** $27.0467 USD
+*   **Azure Total Spend:** 1,000.8931 AUD
+
+A direct sum for total multi-cloud spend is not possible as the costs are in different currencies (USD for AWS and AUD for Azure) and no conversion rate is provided in the context.
+
